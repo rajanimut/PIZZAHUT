@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>keranjang</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <link href="image">
+</head>
+<body>
+      <nav class="navbar navbar-expand-lg" style="height: 50px">
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <img
+            src="image/pizzalogo2.png"
+            alt="Logo"
+            width="38px"
+            class="navbar-brand me-auto"
+          />
+          <div
+            class="font-poppins fst-italic"
+            style="margin-right: 1390px; margin-top: 7px"
+          >
+            <h4>PizzaHut</h4>
+          </div>
+          <ul class="navbar-nav">
+            <li class="nav-item me-2">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item me-2">
+              <a class="nav-link" href="produk.html">Produk</a>
+            </li>
+            <li class="nav-item me-2">
+              <a class="nav-link"  href="promo.html">Promo</a>
+            </li>
+            <li class="nav-item me-2">
+              <a
+                class="nav-link active btn btn-success rounded-pill"
+                aria-current="page"
+                href="#"
+                tabindex="-1"
+                aria-disabled="true"
+                ><i class="bi bi-cart"></i>Keranjang</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+        <!-- MAIN TABLE -->
+    <div class="container-fluid py-5">
+      <div class="container">
+        <h2 class="text-center md-5">Keranjang Belanja</h2>
+        <div class="table-responsive">
+          <table class="table table-hover text-center align-middle">
+            <thead class="table-success ">
+              <tr>
+                <th>Gambar</th>
+                <th>Produk</th>
+                <th>Harga</th>
+                <th>Jumlah</th>
+                <th>Total</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <a
+                    href="image/pizza1.jpg"
+                    data-lightbox="produk"
+                    data-title="Krabby Patty"
+                  >
+                    <img
+                      src="image/pizza1.jpg"
+                      width="100px"
+                      alt="Krabby Patty"
+                      class="img-thumbnail"
+                    />
+                  </a>
+                </td>
+                <td>Pizza toping keju</td>
+                <td>Bp. 40.000</td>
+                <td>1</td>
+                <td>Bp. 40.000</td>
+              </tr>
+              <tr>
+                <td>
+                  <a
+                    href="image/pizza5.webp"
+                    data-lightbox="produk"
+                    data-title="Kelps Shake"
+                  >
+                    <img
+                      src="image/pizza5.webp"
+                      width="100px"
+                      alt="Kelps Shake"
+                      class="img-thumbnail"
+                    />
+                  </a>
+                </td>
+                <td>Pizza tuna mayo</td>
+                <td>Bp. 55.000</td>
+                <td>2</td>
+                <td>Bp. 110.000</td>
+              </tr>
+              <tr>
+                <td>
+                  <a
+                    href="image/pizza3.jpg"
+                    data-lightbox="produk"
+                    data-title="Krusty Dogs"
+                  >
+                    <img
+                      src="image/pizza3.jpg"
+                      width="100px"
+                      alt="Krusty Dogs"
+                      class="img-thumbnail"
+                    />
+                  </a>
+                </td>
+                <td>Pizza toping nugget</td>
+                <td>Bp. 34.000</td>
+                <td>2</td>
+                <td>Bp. 68.000</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr class="table-success">
+                <th colspan="4" class="text-end">Total :</th>
+                <th>Bp. 218.000</th>
+              </tr>
+            </tfoot>
+          </table>
+          <div class="text-end">
+            <button class="btn btn-warning text-light">Checkout</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- MAIN TABLE TUTUP -->
+
+
+    <!--section subscribe-->
+<div class="subscribe-bg container-fluid py-5">
+  <div class="container">
+    <h5 class="text-center text-light mb-5">Temui Kami</h5>
+    <div class="d-flex justify-content-center mb-5 icon-social" style="gap: 40px;">
+      <a href="https://facebook.com/username" target="_blank" class="social-icon"></a>
+        <i class="bi bi-facebook display-6"></i>
+      <a href="https://instagram.com/username" target="_blank" class="social-icon"></a>
+        <i class="bi bi-instagram display-6"></i>
+      <a href="https://twitter.com/username" target="_blank" class="social-icon"></a>
+        <i class="bi bi-twitter-x display-6"></i>
+      <a href="https://youtube.com/@username" target="_blank" class="social-icon"></a>
+        <i class="bi bi-youtube display-6"></i>
+    </div>
+
+  <h5 class="text-center text-light mb-1">Subscribe</h5>
+  <p class="text-center text-muted mb-3">untuk informasi tentang kami</p>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Ketikkan Email">
+          <button class="btn btn-lg btn-warning text-light">Subscribe</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!--subscribe tutup-->
+
+<!--footer-->
+<footer class="text-light py-4 footer-bg">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5 class="fw-bold">Resto Pizza Saya</h5>
+        <p class="text-muted small">Tempat makan enak, myaman, dan terjangkau untuk semua kalangan.</p>
+      </div>
+
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h6 class="fw-bold mb-3">Navigasi</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
+          <li><a href="produk.html" class="text-muted text-decoration-none">Produk</a></li>
+          <li><a href="promo.html" class="text-muted text-decoration-none">Promo</a></li>
+          <li><a href="keranjang.html" class="text-muted text-decoration-none">Keranjang</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4">
+        <h6 class="fw-bold mb-3">Kontak Kami</h6>
+        <ul class="list-unstyled text-muted small">
+          <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>JL Kimia Farma Kesamben</li>
+          <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>085704232648</li>
+          <li class="mb-1"><i class="bi bi-envelope-fill me-2"></i>khongguanbiscuits11111@gmail.com</li>
+        </ul>
+      </div>
+
+    </div>
+    <hr class="border-secondary mt-4 mb-3">
+    <p class="text-center text-muted small mb-0">
+      &copy; 2026 Resto Pizza Saya. All rights reserved.
+    </p>
+  </div>
+</footer>
+<!--footer tutup-->
+  
+</body>
+</html>

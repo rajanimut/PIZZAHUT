@@ -1,0 +1,238 @@
+
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+.banner {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url(image/pizzabg.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+
+.image-banner {
+  margin-top: 0;
+}
+
+.img-produk-two {
+  width: auto;
+}
+
+.img-produk-twoo {
+  height: 149px;
+}
+
+.img-produk {
+  width: auto;
+  height: 183px;
+}
+
+.img-promo {
+  height: 210px;
+}
+
+.img-detail {
+  width: 400px;
+  height: 280px;
+}
+
+.icon-service {
+  width: 90px;
+  height: 90px;
+  border: solid #fff 2px;
+  border-radius: 50%;
+  color: #ffff;
+}
+
+.search {
+  background: #ff0000;
+  border: none;
+}
+
+.background-promo {
+  background: #fff;
+}
+
+.card {
+  background: rgb(255, 255, 255);
+}
+
+.background-produk {
+  background: #fff;
+}
+
+.background-service {
+  height: auto;
+  background: purple;
+}
+
+.background-reservasi {
+  height: auto;
+  background: rgba(131, 1, 131, 0.789);
+}
+
+.card:hover {
+  transform: scale(1.02);
+  transition: 0.3s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card-nohover:hover {
+  transform: none;
+  transition: 0.3s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.testimony {
+  background-color: rgba(114,2,114, 0.8) !important;
+}
+
+.testimony-card {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  border-radius: 16px;
+  padding: 8px;
+  padding: .3s;
+  height: 100%;
+}
+
+.testimony-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.13);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.testimony-card .quote-icon {
+  font-size: 2rem;
+  color: rgba(255, 255, 255, 0.3);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.testimony-card h5 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.testimony-card .author {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 055);
+  margin-bottom: 12px;
+}
+
+.testimony-card p {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.testimony-card .stars{
+  color: #ffc107;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.subscribe-bg {
+  background: dimgray;
+}
+
+.footer-bg {
+  background: rgba(0, 0, 0, 0.525);
+}
+
+.footer .social-icon {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+
+.footer .social-icon:hover {
+  color: #ffc107;
+}
+
+.icon-social {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+
+.all1-banner {
+  height: 50vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url(image/pizzabg.jpeg);;
+  background-size: cover;
+  background-position: center;
+}
+.promo-section {
+  animation: fadeSlideIn 0.4s ease both;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.promo-section .hovered-card {
+  opacity: 0;
+  animation: fadeSlideIn 0.5s ease forwards;
+}
+.promo-section .hovered-card:nth-child(1) {
+  animation-delay: 0.05s;
+}
+.promo-section .hovered-card:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.promo-section .hovered-card:nth-child(3) {
+  animation-delay: 0.15s;
+}
+.promo-section .hovered-card:nth-child(4) {
+  animation-delay: 0.2s;
+}
+.promo-section .hovered-card:nth-child(5) {
+  animation-delay: 0.25s;
+}
+.promo-section .hovered-card:nth-child(6) {
+  animation-delay: 0.3s;
+}
+.promo-section .hovered-card:nth-child(7) {
+  animation-delay: 0.35s;
+}
+.promo-section .hovered-card:nth-child(8) {
+  animation-delay: 0.4s;
+}
+
+/* animasi button active */
+.filter-btn {
+  transition:
+    background-color 00.25s ease,
+    color 0.25s ease,
+    transform 0.15s ease,
+    bos-shadow 0.25s ease,
+}
+.filter-btn:active {
+  transform: scale(0.9s);
+}
+.filter-btn.active {
+  box-shadow: 0 4px 14px rgba(255, 193, 7, 0.45);
+}
+
+.menuprodukhover:hover {
+background-color: #22bff85e !important;
+color: #212529 !important;
+transform: translateX(5px);
+box-shadow: 0 2px 10px #489ee476;
+}

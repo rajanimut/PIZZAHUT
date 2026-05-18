@@ -1,0 +1,1270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>produk</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg" style="height: 50px">
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <img
+            src="image/pizzalogo2.png"
+            alt="Logo"
+            width="38px"
+            class="navbar-brand me-auto"
+          />
+          <div
+            class="font-poppins fst-italic"
+            style="margin-right: 1390px; margin-top: 7px"
+          >
+            <h4>PizzaHut</h4>
+          </div>
+          <ul class="navbar-nav">
+            <li class="nav-item me-2">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item me-2">
+              <a class="nav-link active" aria-current="page" href="#">Produk</a>
+            </li>
+            <li class="nav-item me-2">
+              <a class="nav-link" href="promo.html">Promo</a>
+            </li>
+            <li class="nav-item me-2">
+              <a
+                class="btn btn-success rounded-pill"
+                href="keranjang.html"
+                tabindex="-1"
+                aria-disabled="true"
+                ><i class="bi bi-cart"></i>Keranjang</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div
+      class="container-fluid all1-banner align-items-center d-flex justify-content-center"
+    >
+      <div class="container">
+        <h1 class="text-light text-center mb-3 fw-bold fs-1">
+          Ayo pilih menu anda!
+        </h1>
+        <div class="col-md-8 offset-md-2"></div>
+      </div>
+    </div>
+
+    <!--kategori-->
+    <div class="container-fluid py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 col-lg-3 mb-5">
+            <h4>Kategori</h4>
+            <ul class="list-group list-unstyled">
+              <li><a class="list-group-item list-group-item-action btn btn-warning menuprodukhover active" role="tab" data-bs-toggle="list" href="#semua-produk">Semua Produk</a></li>
+              <li><a class="list-group-item list-group-item-action btn btn-warning menuprodukhover" href="#menu-pizza" role="tab" data-bs-toggle="list">Menu Pizza</a></li>
+              <li><a class="list-group-item list-group-item-action btn btn-warning menuprodukhover" href="#minuman" role="tab" data-bs-toggle="list">Minuman</a></li>
+            </ul>
+          </div>
+
+      <div class="col-md-9">
+        <div class="col-md-8 col-lg-9">
+          <div class="tab-content">
+
+            <div class="tab-pane fade show active" id="semua-produk">
+              <h4 class="text-center mb-4">Semua produk</h4>
+              <div class="row">
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <a
+                      href="image/esteh.jpeg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><div class="img-produk-two"><img
+                        src="image/esteh.jpeg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></div></a>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Es Teh Jumbo</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Es teh segar cocok untuk cuaca panas di siang hari dengan pizza<br><br><br><br><br>
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 5.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk-esteh.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <a
+                      href="image/pizza1.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><div class="img-produk-two"><img
+                        src="image/pizza1.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></div></a>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Keju</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        pizza dengan topping utama keju leleh di atas saus tomat. Teksturnya lembut di dalam dan sedikit renyah di pinggir. Rasa dominan gurih dan creamy
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 40.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk1.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza2.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza2.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Sosis</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        pizza dengan potongan sosis di atas saus tomat dan keju leleh. Rasa gurih dari sosis berpadu dengan keju yang creamy. Tekstur lembut dengan pinggiran sedikit renyah.
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 58.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk2.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <a
+                      href="image/matcha.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><div class="img-produk-two"><img
+                        src="image/matcha.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></div></a>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Matcha</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Minuman berbasis bubuk matcha yang lezat dan menyegarkan<br><br><br><br><br>
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 10.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk-matcha.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <a
+                      href="image/bobamilktea.avif"
+                      data-lightbox="pizza-hut"
+                      data-title="Boba Milk Tea"
+                      ><div class="img-produk-two"><img
+                        src="image/bobamilktea.avif"
+                        class="card-img-top img-produk-twoo"
+                        alt="Boba Milk Tea"
+                    /></div></a>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Boba Milk Tea</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        minuman berbasis susu dan teh yang lezat dan menyegarkan<br><br><br><br><br>
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 12.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk-bobamilktea.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza3.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza3.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Nugget</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        pizza dengan potongan nugget ayam di atas saus tomat dan keju leleh. Rasanya gurih dan sedikit crunchy dari nugget, cocok untuk yang suka rasa ringan
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 34.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk3.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza4.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza4.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Extravaganza</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        extravaganza adalah pizza dengan topping lengkap seperti daging, sosis, sayuran, dan keju leleh. Rasanya lebih kaya karena kombinasi gurih, sedikit manis, dan creamy.
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 65.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk4.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza5.webp"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza5.webp"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Tuna Mayo</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Pizza tuna mayo adalah pizza dengan topping tuna yang dipadukan dengan saus mayones di atas keju leleh. Rasanya gurih dengan sedikit creamy dan aroma khas tuna
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 55.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk5.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza6.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza6.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Tuna Pedas</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Pizza tuna pedas adalah pizza dengan topping tuna yang diberi bumbu pedas di atas saus tomat dan keju leleh. Rasanya gurih dengan sensasi pedas yang terasa di akhir
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 60.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk6.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza7.webp"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza7.webp"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Black Papper</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Pizza black papper adalah pizza dengan topping black papper yang diberi bumbu pedas di atas saus tomat dan keju leleh. Rasanya gurih dengan sensasi pedas
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 34.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk7.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza8.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza8.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Hawaiian Chicken</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Pizza hawaiian chicken adalah pizza dengan topping ayam hawaiian yang diberi bumbu pedas di atas saus tomat dan keju leleh
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 90.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk8.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza9.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza9.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Limosin</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Pizza Limosin adalah pizza dengan topping lengkap dan porsi besar. Roti lembut dengan saus tomat gurih, keju melimpah, dan campuran daging pilihan terbaikk
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 230.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk9.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!--pagination-->
+                <nav aria-label="Page navigation example">
+                  <ul
+                    class="pagination text-center justify-content-center mt-4"
+                  >
+                    <li class="page-item">
+                      <a class="page-link" href="#">Previous</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">1</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">2</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">3</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">Next</a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+
+            <div class="tab-pane fade show" id="menu-pizza">
+              <h4 class="text-center mb-4">Menu Pizza</h4>
+              <div class="row">
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <a
+                      href="image/pizza1.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><div class="img-produk-two"><img
+                        src="image/pizza1.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></div></a>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Keju</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        pizza dengan topping utama keju leleh di atas saus tomat. Teksturnya lembut di dalam dan sedikit renyah di pinggir. Rasa dominan gurih dan creamy
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 40.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk1.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza2.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza2.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Sosis</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        pizza dengan potongan sosis di atas saus tomat dan keju leleh. Rasa gurih dari sosis berpadu dengan keju yang creamy. Tekstur lembut dengan pinggiran sedikit renyah.
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 58.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk2.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza3.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza3.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Nugget</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        pizza dengan potongan nugget ayam di atas saus tomat dan keju leleh. Rasanya gurih dan sedikit crunchy dari nugget, cocok untuk yang suka rasa ringan
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 34.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk3.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza4.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza4.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Extravaganza</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        extravaganza adalah pizza dengan topping lengkap seperti daging, sosis, sayuran, dan keju leleh. Rasanya lebih kaya karena kombinasi gurih, sedikit manis, dan creamy.
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 65.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk4.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza5.webp"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza5.webp"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Tuna Mayo</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Pizza tuna mayo adalah pizza dengan topping tuna yang dipadukan dengan saus mayones di atas keju leleh. Rasanya gurih dengan sedikit creamy dan aroma khas tuna
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 55.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk5.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza6.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza6.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Tuna Pedas</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Pizza tuna pedas adalah pizza dengan topping tuna yang diberi bumbu pedas di atas saus tomat dan keju leleh. Rasanya gurih dengan sensasi pedas yang terasa di akhir
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 60.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk6.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza7.webp"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza7.webp"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Black Papper</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Pizza black papper adalah pizza dengan topping black papper yang diberi bumbu pedas di atas saus tomat dan keju leleh. Rasanya gurih dengan sensasi pedas
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 34.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk7.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza8.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza8.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Hawaiian Chicken</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Pizza hawaiian chicken adalah pizza dengan topping ayam hawaiian yang diberi bumbu pedas di atas saus tomat dan keju leleh
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 90.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk8.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <div class="img-produk-two"><a
+                      href="image/pizza9.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><img
+                        src="image/pizza9.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></a></div>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Pizza Limosin</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Pizza Limosin adalah pizza dengan topping lengkap dan porsi besar. Roti lembut dengan saus tomat gurih, keju melimpah, dan campuran daging pilihan terbaikk
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 230.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk9.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!--pagination-->
+                <nav aria-label="Page navigation example">
+                  <ul
+                    class="pagination text-center justify-content-center mt-4"
+                  >
+                    <li class="page-item">
+                      <a class="page-link" href="#">Previous</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">1</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">2</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">3</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">Next</a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+
+            <div class="tab-pane fade" id="minuman">
+              <h4 class="text-center mb-4">Minuman</h4>
+              <div class="row">
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <a
+                      href="image/esteh.jpeg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><div class="img-produk-two"><img
+                        src="image/esteh.jpeg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></div></a>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Es Teh Jumbo</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Es teh segar cocok untuk cuaca panas di siang hari dengan pizza
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 5.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk-esteh.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <a
+                      href="image/matcha.jpg"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><div class="img-produk-two"><img
+                        src="image/matcha.jpg"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></div></a>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Matcha</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        Minuman berbasis bubuk matcha yang lezat dan menyegarkan
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 10.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk-matcha.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4 mb-3">
+                  <div class="card card-nohover">
+                    <a
+                      href="image/bobamilktea.avif"
+                      data-lightbox="pizza-hut"
+                      data-title="Pizza Hut"
+                      ><div class="img-produk-two"><img
+                        src="image/bobamilktea.avif"
+                        class="card-img-top img-produk-twoo"
+                        alt="Pizza Hut"
+                    /></div></a>
+                    <div class="card-body">
+                      <h5 class="card-title text-center text-warning">
+                        <strong>Boba Milk Tea</strong>
+                      </h5>
+                      <p class="card-text text-center">
+                        minuman berbasis susu dan teh yang lezat dan menyegarkan
+                      </p>
+                      <h4 class="text-center text-warning mb-3">Rp 12.000</h4>
+                      <div class="dropdown text-center">
+                        <button
+                          class="btn btn-outline-warning dropdown-toggle w-100"
+                          type="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                        >
+                          Selengkapnya
+                        </button>
+                        <ul class="dropdown-menu">
+                          <li>
+                            <a class="dropdown-item" href="detailproduk/produk-bobamilktea.html"
+                              >Lihat</a
+                            >
+                          </li>
+                          <li><a class="dropdown-item" href="#">Beli</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!--pagination-->
+                <nav aria-label="Page navigation example">
+                  <ul
+                    class="pagination text-center justify-content-center mt-4"
+                  >
+                    <li class="page-item">
+                      <a class="page-link" href="#">Previous</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">1</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">2</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">3</a>
+                    </li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">Next</a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--section subscribe-->
+<div class="subscribe-bg container-fluid py-5">
+  <div class="container">
+    <h5 class="text-center text-light mb-5">Temui Kami</h5>
+    <div class="d-flex justify-content-center mb-5 icon-social" style="gap: 40px;">
+      <a href="https://facebook.com/username" target="_blank" class="social-icon"></a>
+        <i class="bi bi-facebook display-6"></i>
+      <a href="https://instagram.com/username" target="_blank" class="social-icon"></a>
+        <i class="bi bi-instagram display-6"></i>
+      <a href="https://twitter.com/username" target="_blank" class="social-icon"></a>
+        <i class="bi bi-twitter-x display-6"></i>
+      <a href="https://youtube.com/@username" target="_blank" class="social-icon"></a>
+        <i class="bi bi-youtube display-6"></i>
+    </div>
+
+  <h5 class="text-center text-light mb-1">Subscribe</h5>
+  <p class="text-center text-muted mb-3">untuk informasi tentang kami</p>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Ketikkan Email">
+          <button class="btn btn-lg btn-warning text-light">Subscribe</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!--subscribe tutup-->
+
+<!--footer-->
+<footer class="text-light py-4 footer-bg">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5 class="fw-bold">Resto Pizza Saya</h5>
+        <p class="text-muted small">Tempat makan enak, myaman, dan terjangkau untuk semua kalangan.</p>
+      </div>
+
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h6 class="fw-bold mb-3">Navigasi</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
+          <li><a href="produk.html" class="text-muted text-decoration-none">Produk</a></li>
+          <li><a href="promo.html" class="text-muted text-decoration-none">Promo</a></li>
+          <li><a href="keranjang.html" class="text-muted text-decoration-none">Keranjang</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4">
+        <h6 class="fw-bold mb-3">Kontak Kami</h6>
+        <ul class="list-unstyled text-muted small">
+          <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>JL Kimia Farma Kesamben</li>
+          <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>085704232648</li>
+          <li class="mb-1"><i class="bi bi-envelope-fill me-2"></i>khongguanbiscuits11111@gmail.com</li>
+        </ul>
+      </div>
+
+    </div>
+    <hr class="border-secondary mt-4 mb-3">
+    <p class="text-center text-muted small mb-0">
+      &copy; 2026 Resto Pizza Saya. All rights reserved.
+    </p>
+  </div>
+</footer>
+<!--footer tutup-->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
